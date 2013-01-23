@@ -44,11 +44,6 @@ Back in Barcelona Tim And Steffen had (almost) solved the definition of several 
 for the nmrML data format. Tim is asked to get in touch with Daniel and/or the nmrML 
 mailing list to get this use case onto paper. Tim Ebbels is both on the developer and consumer side, so his input is most valuable.
 
-## NMR-Ident-ML:   
-Keep such data separate from NMR-ML.
-
-## NMR-Quant-ML:
-
 ***
 
 ## UML Use Cases: (Graphical representations of the above)   
