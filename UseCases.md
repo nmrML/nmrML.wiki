@@ -1,6 +1,8 @@
 The following are several use cases which are covered by the nmr-ML format. Each story comes with a brief description of what should be covered, and possibly with a link to a (handcrafted) example document.
 The main use case is raw data storage and visualization of processed data. 
-For each use case capture: Input (what), Output (Goals), , How (methods, algorithms), Who (Humans/Software agent). For later evaluation a set of so called ‘competency questions’ should be collected for each use case. These are the typical question in natural language that an end user would like the DTB/knowledgebase to be able to answer. These can be later used in the evaluation phase to test for coverage gaps.
+For each use case capture: Input (what), Output (Goals), , How (methods, algorithms), Who (Humans/Software agent). There should be an example xml file for each use case.   
+
+For later evaluation a set of so called ‘competency questions’ should be collected for each use case. These are the typical question in natural language that an end user would like the DTB/knowledgebase to be able to answer. These can be later used in the evaluation phase to test for coverage gaps.
 
 ## NMR-ML Use Cases: (textual)
 
