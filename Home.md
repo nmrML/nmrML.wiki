@@ -5,5 +5,4 @@ https://github.com/DSchober/NMR-ML/wiki/UseCases
 
 Contents:
 * [Use Cases](https://github.com/NMR-ML/NMR-ML/wiki/UseCases)
-* [Contributing](Contributing)
-
+* [Contributing](https://github.com/NMR-ML/NMR-ML/Contributing)
