@@ -15,22 +15,22 @@ Reproduction of spectra processing (c)
 Look into CML Spect for NMR raw data storage of spectrum data (with peaks)
 
 ### 2.	Submission, storage of  data processing (d)
-Bucketing, statistical data
-Generate graphical data representations
+Bucketing, statistical data   
+Generate graphical data representations   
 Import/Export Parser for R, Batman, metaboquant, rNMR, MatLab, ...
-
-### 3.	Annotate Raw Data with experimental Metadata (biological  and analytical) 
-### 4. Search & Retrieve Experiments according to metadata descriptors
-### 5. Integrate & Compare Experiments from multiple sources, i.e. metabolights, GMD,  ...
+### 3. Visualize processed data/NMR Spectrograms
+### 4. Annotate Raw Data with experimental Metadata (biological  and analytical) 
+### 5. Search & Retrieve Experiments according to metadata descriptors
+### 6. Integrate & Compare Experiments from multiple sources, i.e. metabolights, GMD,  ...
 Here a Sparql endpoint accesses data from MetaboLights (EBI) & GMD (Golm metabolites-DTB) , e.g. retrieve LC MS experiments on Arabidopsis.
-### 6. Annotate publications in Literature DTBs
+### 7. Annotate publications in Literature DTBs
 
-### 7. Serve quality assurance: (more or less for all the above)
+### 8. Serve quality assurance: (more or less for all the above)
 -	Increase Precision & Recall for IR
 -	ensure data completeness, i.e. via a minimal Information standard
 -	validate data on plausibility and consistency, i.e. discover & prevent erroneous entries
 
-### 8. Use case of Matthias S. Klein, University of Regensburg as covered in examples on http://www.metabolomicscentre.ca/nmrML/biosample-concentrations.xml 
+### 9. Use case of Matthias S. Klein, University of Regensburg as covered in examples on http://www.metabolomicscentre.ca/nmrML/biosample-concentrations.xml 
  (see google nmr forum at https://groups.google.com/forum/#!topic/nmrml/z1DZLVPPe9Y ):
 “MatLab certainly has an XML read library, and a first "tick-off" thingy would be to write 
 a standalone converter that converts nmrML into your metaboquant flavour of CSV, so that you don't need 
@@ -40,7 +40,7 @@ Steffen Neumann created an example for R in https://github.com/sneumann/NMR-ML (
 the official https://github.com/NMR-ML/NMR-ML repo). Once nmrML has stabilized, it makes more sense to actually have the import integrated into metaboquant proper, but in the next few months nmrML might be too much of a moving target. Would it be possible to export metaboquant results into nmrML ?! 
 Actually, that standalone converter could also convert into the Metabolights "Metabolite assignment file" *.maf format, then you'd kill two birds with one stone in the end!
 
-### 9. Tim Ebbels Use Case:
+### 10. Tim Ebbels Use Case:
 Back in Barcelona Tim And Steffen had (almost) solved the definition of several UseCases 
 for the nmrML data format. Tim is asked to get in touch with Daniel and/or the nmrML 
 mailing list to get this use case onto paper. Tim Ebbels is both on the developer and consumer side, so his input is most valuable.
