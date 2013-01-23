@@ -18,6 +18,10 @@ Import/Export Parser for R, Batman, metaboquant, rNMR, MatLab, ...
 
 ###  Visualize processed data/NMR Spectrograms, generate graphical data representations     
 Vendor independent xml based NMR Spectrum visualization (e.g. an R package that plots an array), later from within Metabolights    
+
+### Preparing Metabolights data matrix
+www.metabolights.org requires an intensity array (called metabolite assignment file, short MAF) that is shown on the "Metabolites Identified" tab of an accession. Jane User wants to convert all of her nmrML files from a study that were processed by e.g. metaboquant into a MAF file.
+
 ###  Integrate & Compare Experiments from multiple sources, i.e. metabolights, GMD,  ...
 Here a Sparql endpoint accesses data from MetaboLights (EBI) & GMD (Golm metabolites-DTB) , e.g. retrieve LC MS experiments on Arabidopsis.   
 ###  Annotate Raw Data with experimental Metadata (biological  and analytical) 
