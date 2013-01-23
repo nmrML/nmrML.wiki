@@ -6,9 +6,6 @@ For later evaluation a set of so called ‘competency questions’ should be col
 
 ## NMR-ML Use Cases: (textual)
 
-_Bordeaux amended Use cases_:  
-Mainly reproduction, i.e.  Re-run an nmr experiment or spectra processing ; validation
-
 ### Submission & persistent storage of raw NMR Data, incl all parameters important for loss free  reproduction.    
 We want an open NMR ML standard that exclusively encodes the raw data (FID data) coming from the NMR Instruments (in the Bruker directory) and the processed spectrum, quite in analogy to what PSI mzML does for Mass spec.  An ISA Tab recommendation should be generated to specify what is absolutely mandatory. The format should be parsable into Metabolights with ease. The data should serve data visualization tools (see below).
 -	for acquisition (a, b) :  Capture what is in  Bruker/Agilent/Jeol experiment file/directory & check if the pulse program is included in the constructor exp file/directory (it is OK for Bruker)
