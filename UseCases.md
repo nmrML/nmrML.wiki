@@ -17,7 +17,8 @@ Bucketing, statistical data
 Import/Export Parser for R, Batman, metaboquant, rNMR, MatLab, ...   
 
 ###  Visualize processed data/NMR Spectrograms, generate graphical data representations     
-Vendor independent xml based NMR Spectrum visualization (e.g. an R package that plots an array), later from within Metabolights    
+Vendor independent xml based NMR Spectrum visualization (e.g. an R package that plots an array), later from within Metabolights   
+Catherine Deborde, 3:28 PM Feb 1: to obtain absolute quantification, calibration data (calibration slopes or response factors) should be determined with several spectra with known concentrations of reference compounds with the same acquisition parameters as the biosample spectrum. Where will be such set of spectra stored ? 
 
 ### Preparing Metabolights data matrix
 www.metabolights.org requires an intensity array (called metabolite assignment file, short MAF) that is shown on the "Metabolites Identified" tab of an accession. Jane User wants to convert all of her nmrML files from a study that were processed by e.g. metaboquant into a MAF file.
