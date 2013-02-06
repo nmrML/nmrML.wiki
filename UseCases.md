@@ -6,15 +6,15 @@ For later evaluation a set of so called ‘competency questions’ should be col
 
 ## NMR-ML Use Cases: (textual)
 
-### Submission & persistent storage of raw NMR Data, incl all parameters important for loss free  reproduction.    
+### Submission & persistent storage of raw and processed NMR Data, incl all parameters important for loss free  reproduction.    
 We want an open NMR ML standard that exclusively encodes the raw data (FID data) coming from the NMR Instruments (in the Bruker directory) and the processed spectrum, quite in analogy to what PSI mzML does for Mass spec.  An ISA Tab recommendation should be generated to specify what is absolutely mandatory. The format should be parsable into Metabolights with ease. The data should serve data visualization tools (see below).
 -	for acquisition (a, b) :  Capture what is in  Bruker/Agilent/Jeol experiment file/directory & check if the pulse program is included in the constructor exp file/directory (it is OK for Bruker)
 FID (mandatory) and optionally 1r or 2rr and raw or processed peaks lists or buckets. For 1D and 2D spectra
 Reproduction of spectra processing (c)  
 Look into CML Spect for NMR raw data storage of spectrum data (with peaks)
 -	for data processing (d)   
-Bucketing, statistical data   
-Import/Export Parser for R, Batman, metaboquant, rNMR, MatLab, ...   
+Bucketing, statistical data on buckets   
+Import/Export Parser for R, Batman, Metaboquant, rNMR, MatLab, ... (_AM_: precise  Export of xx, Import of xx?) (Import of annotation and quantification data in this use case or in another use case?)   
 
 ###  Visualize processed data/NMR Spectrograms, generate graphical data representations     
 Vendor independent xml based NMR Spectrum visualization (e.g. an R package that plots an array), later from within Metabolights   
