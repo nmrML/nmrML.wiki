@@ -4,7 +4,7 @@ For each use case capture: Input (what), Output (Goals), , How (methods, algorit
 
 For later evaluation a set of so called ‘competency questions’ should be collected for each use case. These are the typical question in natural language that an end user would like the DTB/knowledgebase to be able to answer. These can be later used in the evaluation phase to test for coverage gaps.
 
-## NMR-ML Use Cases: (textual)
+## nmrML Use Cases: (textual)
 
 ### Submission & persistent storage of raw NMR Data, incl all parameters important for loss free  reproduction.    
 We want an open NMR ML standard that exclusively encodes the raw data (FID data) coming from the NMR Instruments (in the Bruker directory) and the processed spectrum, quite in analogy to what PSI mzML does for Mass spec.  An ISA Tab recommendation should be generated to specify what is absolutely mandatory. The format should be parsable into Metabolights with ease. The data should serve data visualization tools (see below).
@@ -39,7 +39,7 @@ a standalone converter that converts nmrML into your metaboquant flavour of CSV,
 any changes to metaboquant just yet, and we (including you, if you want) could maintain the reader 
 on the nmrML site, maybe even with the Matlab clone Octave or whatever, because we don't have a Matlab license. 
 Steffen Neumann created an example for R in https://github.com/sneumann/NMR-ML (which is a fork of 
-the official https://github.com/NMR-ML/NMR-ML repo). Once nmrML has stabilized, it makes more sense to actually have the import integrated into metaboquant proper, but in the next few months nmrML might be too much of a moving target. Would it be possible to export metaboquant results into nmrML ?! 
+the official https://github.com/nmrML/nmrML repo). Once nmrML has stabilized, it makes more sense to actually have the import integrated into metaboquant proper, but in the next few months nmrML might be too much of a moving target. Would it be possible to export metaboquant results into nmrML ?! 
 Actually, that standalone converter could also convert into the Metabolights "Metabolite assignment file" *.maf format, then you'd kill two birds with one stone in the end!
 
 ###  Tim Ebbels Use Case:
