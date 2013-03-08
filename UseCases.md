@@ -48,8 +48,22 @@ Back in Barcelona Tim And Steffen had (almost) solved the definition of several 
 for the nmrML data format. Tim is asked to get in touch with Daniel and/or the nmrML 
 mailing list to get this use case onto paper. Tim Ebbels is both on the developer and consumer side, so his input is most valuable.
 
+### Conversion Use Cases:
+#### Software lib use case:
+- Input: Jcamp-DX, Varian, Bruker, Jeol, NMRStar formatted file
+- Output: nmrML formatted file
+- Who: Software
+- How: Passes input file name and output file name to conversion tool, which the input file to create the output file.
+
+#### Web app use case
+- Input: Jcamp-DX, Varian, Bruker, Jeol, NMRStar formatted file
+- Output: nmrML formatted file
+- Who: User wanting to get file in nmrML for storage or use in a tool that supports nmrML.
+- How: Uploads file to conversion service and gets a link to download the converted file.
+
+Convert Jcamp-DX, Varian, Bruker, Jeol, NMRStar formats to NMRml with an easy to use library or web app.
+
 ***
 
 ## UML Use Cases: (Graphical representations of the above)   
 ... Will follow when textual use cases are more robust and when needed for the specification doc and papers.
-
