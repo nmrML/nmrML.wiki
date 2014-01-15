@@ -5,3 +5,4 @@ nmrML is currently under development. To join the discussion visit our [google-g
 Contents:
 * [[Use Cases|UseCases]]
 * [[Contributing]]
+* [[nmrML release process]]
