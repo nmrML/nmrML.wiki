@@ -1,7 +1,14 @@
 This describes the process of releasing a new version of nmrML
 
 1. check the technical correctness of XSD, CV, and mapping file:
+xsd and xml syntax is checked by xml validator
+CV is validated via Protege OntoCheck plugin for metadata completeness
+(CV is validated ontologically by Hermit DL reasoner for logic consistency)
+ 
 2. validate the example files
+xml instance is validated against the nmrML.xsd via Oxygens xerces validator ensuring syntactic and limited semantic compliance
+(The next validation shell is the semantic validation via mapping rules by the semantioc validator ...)
+
 3. create the generated HTML documentation for XSD, CV, and mapping file:
 ...
 8. after the release, announce at the following channels:
