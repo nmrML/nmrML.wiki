@@ -1,5 +1,7 @@
 This describes the process of releasing a new version of nmrML
 
+[Will convert this into UML Graphics]
+
 1. check the technical correctness of XSD, CV, and mapping file:
 xsd and xml syntax is checked by xml validator
 CV is validated via Protege OntoCheck plugin for metadata completeness
