@@ -11,6 +11,9 @@ xml instance is validated against the nmrML.xsd via Oxygens xerces validator ens
 
 3. create the generated HTML documentation for XSD, CV, and mapping file:
 ...
+4. Update repositories with new file versions
+    Upload new nmrCV to Bioportal and (OLS)ontology libraries for public access, e.g. via ISA Tools.
+
 8. after the release, announce at the following channels:
   - nmrml mailing list
   - twitter (Phillipe Rocca-Serra)
