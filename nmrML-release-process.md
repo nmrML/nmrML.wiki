@@ -20,5 +20,13 @@ xml instances are validated against the nmrML.xsd via Oxygens xerces validator, 
   - metabolomics news
   - ISA twitter
 
+
+A new nmrCV.owl should be released by updating the file on the github without changing the name of the file (this would alter the propagation of the file to ontology services that rely on file stable URI). For this reason an internal version number (owl:versionInfo, with two decimals (x.y.z) should be increased:
+
+•	x should be increased when a first level term are renamed added deleted or rearranged in the structure. Such rearrangement is supposed to be rare and is very likely to have repercussion on the mapping.
+•	y should be increased when any other term except the first level one is altered.
+•	z should be increased when there is no term addition or deletion but just editing on the definitions or other minor changes.
+
+
 REMARKS:  http://nmrml.org/schema/nmrML.xsd -> make copying that from git to web pages part of the release-process Makefile (SN is adding an issue there) http://nmrml.org/cv/v1.0.0.rc1/nmrCV.owl 
 
