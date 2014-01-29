@@ -1,9 +1,8 @@
-
 The website is maintained as a special branch "gh-pages" in the nmrML repository
 at https://github.com/nmrML/nmrML/tree/gh-pages .
 
 It is a good idea to create some directory (say, nmrML) on your computer,
-and in there clone the nmrML repo twice: nmrML/code and nmrML/gh-pages
+and in there clone the nmrML repo twice: nmrML/devel and nmrML/gh-pages
 which saves switching forth and back. 
 
 Because the gh-pages branch is rather small, it is a good idea 
