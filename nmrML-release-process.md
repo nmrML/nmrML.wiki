@@ -16,7 +16,7 @@ xml instances are validated against the nmrML.xsd via Oxygens xerces validator, 
 5. In the CV delete obsoleted classes and upload the new nmrCV version to the Bioportal ontology library for public access, e.g. by ISA Tools.
 
 6. after the release, announce at the following channels:
-  - nmrml mailing list
+  - nmrml mailing list (Please subscribe at https://groups.google.com/forum/?hl=en#!forum/nmrml )
   - metabolomics news
   - ISA twitter
 
