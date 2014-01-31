@@ -1,6 +1,7 @@
 This describes the process of releasing a new version of nmrML
 
-[Will be converted into UML Graphics scheme soon]
+0. Declare a feature 
+1. In the CV delete obsoleted classes 
 
 1. Check the technical correctness of XSD, CV, and mapping file:
 xsd and xml syntax is checked by a standard xml validator. The CV is validated via Protege 4.0 on correct syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance.
@@ -9,11 +10,22 @@ xsd and xml syntax is checked by a standard xml validator. The CV is validated v
 xml instances are validated against the nmrML.xsd via Oxygens Xerces validator, ensuring syntactic and also (limited) semantic compliance and nmrML schema adherence.
 (The next (upcoming) validation shell is the semantic validation via mapping rules by the nmrML semantic validator tool to be developed)
 
-3. Update repositories with new file versions
+
+5. From here on, no changes in the github nmrML master are allowed.
+
+5. Create a tag on the github repository master to mark the release
+
+6. Create a tag on the github repository gh-pages branch to mark the release
+
+5. 
+
+5. upload the new nmrCV version to the Bioportal ontology library for public access, e.g. by ISA Tools.
+
 
 4. Autogenerate HTML documentation for XSD (at http://nmrml.org/schema/v1.0.rc1/doc/), CV (at http://nmrml.org/cv/v1.0.rc1/doc/ ), and mapping files ...
 
-5. In the CV delete obsoleted classes and upload the new nmrCV version to the Bioportal ontology library for public access, e.g. by ISA Tools.
+
+3. Update repositories with new file versions
 
 6. After the release, announce at the following channels:
   - nmrml mailing list (Please subscribe at https://groups.google.com/forum/?hl=en#!forum/nmrml )
