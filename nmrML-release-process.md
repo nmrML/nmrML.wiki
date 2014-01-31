@@ -1,6 +1,7 @@
 This describes the process of releasing a new version of nmrML
 
-0. Declare a feature 
+0. Declare a feature freeze for the release
+
 1. In the CV delete obsoleted classes 
 
 1. Check the technical correctness of XSD, CV, and mapping file:
