@@ -1,13 +1,18 @@
 This describes the process of releasing a new version of nmrML
 
-0. Declare a feature freeze for the release
+0. Declare a feature freeze for the release on the mailing list
+1. Tag featurefreeze-VERSION in the github repo
+
+Cleanup, Check, generate derived files and prepare release:
 
 1. In the CV delete obsoleted classes 
+2. Check the technical correctness of XSD: `make validate-nmrml-schema`
+3. Check the technical correctness of CV (The CV is validated via Protege 4.0 on correct syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance)
+4. Check the technical correctness of mapping file `make validate-nmrml-mapping`
+5. Generate nmrCV.obo (You need to manually save ontologies/nmrCV.owl as ontologies/nmrCV.obo with Protege4)
 
-1. Check the technical correctness of XSD, CV, and mapping file:
-xsd and xml syntax is checked by a standard xml validator. The CV is validated via Protege 4.0 on correct syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance.
  
-2. Validate the example files
+2. Validate the example files `make validate-HMDB00005`
 xml instances are validated against the nmrML.xsd via Oxygens Xerces validator, ensuring syntactic and also (limited) semantic compliance and nmrML schema adherence.
 (The next (upcoming) validation shell is the semantic validation via mapping rules by the nmrML semantic validator tool to be developed)
 
@@ -27,6 +32,8 @@ xml instances are validated against the nmrML.xsd via Oxygens Xerces validator, 
 
 
 3. Update repositories with new file versions
+
+1. Tag release-VERSION in the github repo
 
 6. After the release, announce at the following channels:
   - nmrml mailing list (Please subscribe at https://groups.google.com/forum/?hl=en#!forum/nmrml )
