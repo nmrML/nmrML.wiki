@@ -6,38 +6,45 @@ This describes the process of releasing a new version of nmrML
 Cleanup, Check, generate derived files and prepare release:
 
 1. In the CV delete obsoleted classes 
-2. Check the technical correctness of XSD: `make validate-nmrml-schema`
-3. Check the technical correctness of CV (The CV is validated via Protege 4.0 on correct syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance)
-4. Check the technical correctness of mapping file `make validate-nmrml-mapping`
-5. Generate nmrCV.obo (You need to manually save ontologies/nmrCV.owl as ontologies/nmrCV.obo with Protege4) 
-6. Validate the example files `make validate-HMDB00005` and `make validate-bmse000325`
-xml instances are validated against the nmrML.xsd via Oxygens Xerces validator, ensuring syntactic and also (limited) semantic compliance and nmrML schema adherence.
-(The next (upcoming) validation shell is the semantic validation via mapping rules by the nmrML semantic validator tool to be developed). Use `make validate-all` to validate everything contained in the Makefile.
-7. Generate HTML documentation for XSD (at http://nmrml.org/schema/v1.0.rc1/doc/), 
-8. Generate HTML documentation for CV (at http://nmrml.org/cv/v1.0.rc1/doc/ ), 
-9. Generate HTML documentation for the mapping file
+1. Check the technical correctness of CV (The CV is validated via Protege 4.0 on correct syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance)
+1. Generate nmrCV.obo (You need to manually save ontologies/nmrCV.owl as ontologies/nmrCV.obo with Protege4) 
 
+Now we can run the automatic validations from the Makefile (see below), or manually 
+validate XML example files against the nmrML.xsd via Oxygens Xerces validator, ensuring syntactic and also (limited) semantic compliance and nmrML schema adherence.
 
-5. From here on, no changes in the github nmrML master are allowed.
+1. Check the technical correctness of mapping file `make validate-nmrml-mapping`
+1. Check the technical correctness of XSD: `make validate-nmrml-schema`
+1. Validate the example files `make validate-HMDB00005` and `make validate-bmse000325`
+1. Use `make validate-all` to validate everything contained in the Makefile.
 
-5. Create a tag on the github repository master to mark the release
+Once everything validates and is correct, we generate documentation:
 
-6. Create a tag on the github repository gh-pages branch to mark the release
+1. Generate HTML documentation for XSD (at http://nmrml.org/schema/v1.0.rc1/doc/), 
+1. Generate HTML documentation for CV (at http://nmrml.org/cv/v1.0.rc1/doc/ ), 
+1. Generate HTML documentation for the mapping file
 
-5. upload the new nmrCV version to the Bioportal ontology library for public access, e.g. by ISA Tools.
+From here on, no changes in the github nmrML master are allowed.
 
+1. Create a tag on the github repository master to mark the release
+1. Tag release-VERSION in the github repo `git tag -a release-v1.0.RC1 -m "Creating the first official version."` (don't forget the -a here !)
 
+1. Copy all files from github nmrML master to github gh-pages master
+1. push to github nmrML gh-pages to make it live
+1. Check for broken links on the website with `make gh-pages-linkcheck`
+1. Manually check the website for good appearance
+1. Create a tag on the github repository gh-pages branch to mark the release
 
+Now we have everything updated and published in our universe, 
+and take care of the rest of the world:
 
-3. Update repositories with new file versions
-
-1. Tag release-VERSION in the github repo
-
-6. After the release, announce at the following channels:
+1. upload the new nmrCV version to the Bioportal ontology library for public access, e.g. by ISA Tools. [STN: who ? how ?!]
+1. After the release, announce at the following channels:
   - nmrml mailing list (Please subscribe at https://groups.google.com/forum/?hl=en#!forum/nmrml )
   - metabolomics news
   - ISA twitter
 
+
+----------------------
 
 A new nmrCV.owl should be released by updating the file on the github without changing the name of the file (this would alter the propagation of the file to ontology services that rely on file stable URI). For this reason an internal version number (owl:versionInfo, with two decimals (x.y.z) should be increased:
 
