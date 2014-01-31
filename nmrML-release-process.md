@@ -9,12 +9,13 @@ Cleanup, Check, generate derived files and prepare release:
 2. Check the technical correctness of XSD: `make validate-nmrml-schema`
 3. Check the technical correctness of CV (The CV is validated via Protege 4.0 on correct syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance)
 4. Check the technical correctness of mapping file `make validate-nmrml-mapping`
-5. Generate nmrCV.obo (You need to manually save ontologies/nmrCV.owl as ontologies/nmrCV.obo with Protege4)
-
- 
-2. Validate the example files `make validate-HMDB00005`
+5. Generate nmrCV.obo (You need to manually save ontologies/nmrCV.owl as ontologies/nmrCV.obo with Protege4) 
+6. Validate the example files `make validate-HMDB00005` and `make validate-bmse000325`
 xml instances are validated against the nmrML.xsd via Oxygens Xerces validator, ensuring syntactic and also (limited) semantic compliance and nmrML schema adherence.
-(The next (upcoming) validation shell is the semantic validation via mapping rules by the nmrML semantic validator tool to be developed)
+(The next (upcoming) validation shell is the semantic validation via mapping rules by the nmrML semantic validator tool to be developed). Use `make validate-all` to validate everything contained in the Makefile.
+7. Generate HTML documentation for XSD (at http://nmrml.org/schema/v1.0.rc1/doc/), 
+8. Generate HTML documentation for CV (at http://nmrml.org/cv/v1.0.rc1/doc/ ), 
+9. Generate HTML documentation for the mapping file
 
 
 5. From here on, no changes in the github nmrML master are allowed.
@@ -23,12 +24,9 @@ xml instances are validated against the nmrML.xsd via Oxygens Xerces validator, 
 
 6. Create a tag on the github repository gh-pages branch to mark the release
 
-5. 
-
 5. upload the new nmrCV version to the Bioportal ontology library for public access, e.g. by ISA Tools.
 
 
-4. Autogenerate HTML documentation for XSD (at http://nmrml.org/schema/v1.0.rc1/doc/), CV (at http://nmrml.org/cv/v1.0.rc1/doc/ ), and mapping files ...
 
 
 3. Update repositories with new file versions
