@@ -40,9 +40,12 @@ and take care of the rest of the world:
 1. upload the new nmrCV version to the Bioportal ontology library for public access, e.g. by ISA Tools. [STN: who ? how ?!]
 1. After the release, announce at the following channels:
   - nmrml mailing list (Please subscribe at https://groups.google.com/forum/?hl=en#!forum/nmrml )
-  - metabolomics news
+  - metabolomics news,e.g. http://www.metabonews.ca/Feb2014/MetaboNews_Feb2014.htm#Data_Standards
   - ISA twitter
-
+  - HMDB and Drugbank news section
+  - Anouncement on biosharing website
+  - rNMR mailing list: http://lists.nmrfam.wisc.edu/mailman/listinfo/rnmr at rnmr@lists.nmrfam.wisc.edu
+   - RFMF email list, France 
 
 ----------------------
 
