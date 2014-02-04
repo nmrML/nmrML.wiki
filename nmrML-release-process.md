@@ -1,53 +1,56 @@
-This describes the process of releasing a new version of nmrML
+This describes the process of releasing a new version of nmrML.
+As nmrML is composed of the XML schema file and the CV file, the release concernes these files primarily. However we try to keep the example files as well as the specification and HTML serialisations in sync as well.
 
-0. Declare a feature freeze for the release on the mailing list
-1. Tag featurefreeze-VERSION in the github repo
+1. Declare a feature freeze for the release on the mailing list
+2. Tag featurefreeze-VERSION in the github repo
 
 Cleanup, Check, generate derived files and prepare release:
 
-1. In the CV: delete obsoleted classes 
-1. Check the technical correctness of CV (The CV is validated via Protege 4.0 on correct syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance)
-1. Generate nmrCV.obo (You need to manually save ontologies/nmrCV.owl as ontologies/nmrCV.obo with Protege4) 
+1. In the CV: delete classes binned under _obsolete (delete also _purgatory classes ?)
+2. Remove imported artefacts from the CV
+3. Check technical correctness of CV (The CV is validated via Protege 4.0 on correct owl syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance)
+4. To support the semantic validator we have to generate an nmrCV.obo by manually saving nmrCV.owl in obo format via P4.0 save_as option
 
 Now we can run the automatic validations from the Makefile (see below), or manually 
 validate XML example files against the nmrML.xsd via Oxygens Xerces validator, ensuring syntactic and also (limited) semantic compliance and nmrML schema adherence.
 
-1. Use `make validate-all` to validate everything contained in the Makefile, or individually
-    1. Check the technical correctness of mapping file `make validate-nmrml-mapping`
-    1. Check the technical correctness of XSD: `make validate-nmrml-schema`
-    1. Validate the example files `make validate-HMDB00005` and `make validate-bmse000325`
+5. Use `make validate-all` to validate everything contained in the Makefile, or individually
+    
+   1. Check the technical correctness of XSD: `make validate-nmrml-schema`
+   2. Check the technical correctness of mapping file: `make validate-nmrml-mapping`
+   3. Validate the example data files: `make validate-HMDB00005` and `make validate-bmse000325`
 
-Once everything validates and is correct, we generate documentation:
+6. Once everything validates and is correct, we generate browser friendly HTML documentation:
 
-1. Generate HTML documentation for XSD (at http://nmrml.org/schema/v1.0.rc1/doc/), 
-1. Generate HTML documentation for CV with Protege into https://github.com/nmrML/nmrML/tree/master/docs/CVDocumentation/OwlDoc 
-1. Generate HTML documentation for the mapping file `make docs/mapping_and_cv.html`
+   1. Generate HTML documentation for XSD (at http://nmrml.org/schema/v1.0.rc1/doc/) using Oxygen 
+   2. Generate HTML documentation for CV with Protege OWLDOc into https://github.com/nmrML/nmrML/tree/master/docs/CVDocumentation/OwlDoc 
+   3. Generate HTML documentation for the mapping file `make docs/mapping_and_cv.html`
 
 From here on, no changes in the github nmrML master are allowed.
 
-1. Create a tag on the github repository master to mark the release
-1. Tag release-VERSION in the github repo `git tag -a release-v1.0.RC1 -m "Creating the first official version."` (don't forget the -a here !)
+7. Create a tag on the github repository master to mark the release
+8. Tag release-VERSION in the github repo `git tag -a release-v1.0.RC1 -m "Creating the first official version."` (don't forget the -a here !)
 
-1. Copy all files from github nmrML master to github gh-pages master
+9. Copy all files from github nmrML master to github gh-pages master
     - Copy CV and documentation `make gh-pages-cv-install`, will apear at http://nmrml.org/cv/v1.0.rc1/doc/ 
     - Copy mapping file and documentation: `make gh-pages-mapping-install`, will appear at http://nmrml.org/cv/v1.0.rc1/doc/mapping/mapping_and_cv.html 
-1. push to github nmrML gh-pages to make it live
-1. Check for broken links on the website with `make gh-pages-linkcheck`
-1. Manually check the website for good appearance
-1. Create a tag on the github repository gh-pages branch to mark the release
+10. push to github nmrML gh-pages to make it live
+11. Check for broken links on the website with `make gh-pages-linkcheck`
+12. Manually check the website for good appearance
+13. Create a tag on the github repository gh-pages branch to mark the release
 
-Now we have everything updated and published in our universe, 
-and take care of the rest of the world:
+Now we have everything updated and published in our universe, and take care of the rest of the world:
 
-1. upload the new nmrCV version to the Bioportal ontology library for public access, e.g. by ISA Tools. [STN: who ? how ?!]
-1. After the release, announce at the following channels:
+14. upload the new nmrCV version to the Bioportal ontology library for public access, e.g. by ISA Tools. [STN: who ? DS can do it. Did it before with nmr.owl]
+
+15. After the release, announce at the following channels:
   - nmrml mailing list (Please subscribe at https://groups.google.com/forum/?hl=en#!forum/nmrml )
   - metabolomics news,e.g. http://www.metabonews.ca/Feb2014/MetaboNews_Feb2014.htm#Data_Standards
   - ISA twitter
   - HMDB and Drugbank news section
   - Anouncement on biosharing website
   - rNMR mailing list: http://lists.nmrfam.wisc.edu/mailman/listinfo/rnmr at rnmr@lists.nmrfam.wisc.edu
-   - RFMF email list, France 
+  - RFMF email list, France 
 
 ----------------------
 
