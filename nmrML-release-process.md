@@ -20,7 +20,7 @@ validate XML example files against the nmrML.xsd via Oxygens Xerces validator, e
 Once everything validates and is correct, we generate documentation:
 
 1. Generate HTML documentation for XSD (at http://nmrml.org/schema/v1.0.rc1/doc/), 
-1. Generate HTML documentation for CV into https://github.com/nmrML/nmrML/tree/master/docs/CVDocumentation/OwlDoc 
+1. Generate HTML documentation for CV with Protege into https://github.com/nmrML/nmrML/tree/master/docs/CVDocumentation/OwlDoc 
 1. Generate HTML documentation for the mapping file `make docs/mapping_and_cv.html`
 
 From here on, no changes in the github nmrML master are allowed.
