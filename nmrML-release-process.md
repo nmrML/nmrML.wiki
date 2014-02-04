@@ -5,23 +5,23 @@ This describes the process of releasing a new version of nmrML
 
 Cleanup, Check, generate derived files and prepare release:
 
-1. In the CV delete obsoleted classes 
+1. In the CV: delete obsoleted classes 
 1. Check the technical correctness of CV (The CV is validated via Protege 4.0 on correct syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance)
 1. Generate nmrCV.obo (You need to manually save ontologies/nmrCV.owl as ontologies/nmrCV.obo with Protege4) 
 
 Now we can run the automatic validations from the Makefile (see below), or manually 
 validate XML example files against the nmrML.xsd via Oxygens Xerces validator, ensuring syntactic and also (limited) semantic compliance and nmrML schema adherence.
 
-1. Check the technical correctness of mapping file `make validate-nmrml-mapping`
-1. Check the technical correctness of XSD: `make validate-nmrml-schema`
-1. Validate the example files `make validate-HMDB00005` and `make validate-bmse000325`
-1. Use `make validate-all` to validate everything contained in the Makefile.
+1. Use `make validate-all` to validate everything contained in the Makefile, or individually
+    1. Check the technical correctness of mapping file `make validate-nmrml-mapping`
+    1. Check the technical correctness of XSD: `make validate-nmrml-schema`
+    1. Validate the example files `make validate-HMDB00005` and `make validate-bmse000325`
 
 Once everything validates and is correct, we generate documentation:
 
 1. Generate HTML documentation for XSD (at http://nmrml.org/schema/v1.0.rc1/doc/), 
-1. Generate HTML documentation for CV (at http://nmrml.org/cv/v1.0.rc1/doc/ ), 
-1. Generate HTML documentation for the mapping file
+1. Generate HTML documentation for CV into https://github.com/nmrML/nmrML/tree/master/docs/CVDocumentation/OwlDoc 
+1. Generate HTML documentation for the mapping file `make docs/mapping_and_cv.html`
 
 From here on, no changes in the github nmrML master are allowed.
 
@@ -29,6 +29,8 @@ From here on, no changes in the github nmrML master are allowed.
 1. Tag release-VERSION in the github repo `git tag -a release-v1.0.RC1 -m "Creating the first official version."` (don't forget the -a here !)
 
 1. Copy all files from github nmrML master to github gh-pages master
+    - Copy CV and documentation `make gh-pages-cv-install`, will apear at http://nmrml.org/cv/v1.0.rc1/doc/ 
+    - Copy mapping file and documentation: `make gh-pages-mapping-install`, will appear at http://nmrml.org/cv/v1.0.rc1/doc/mapping/mapping_and_cv.html 
 1. push to github nmrML gh-pages to make it live
 1. Check for broken links on the website with `make gh-pages-linkcheck`
 1. Manually check the website for good appearance
