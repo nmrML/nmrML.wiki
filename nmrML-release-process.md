@@ -17,10 +17,10 @@ Our version release process for an nmrML file and as employed under Git is as fo
   * Check technical correctness of CV (The CV is validated via Protege 4.0 on correct owl syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance)
 
 1b. For the XSD:
-  * Now we can run automatic validations from a Makefile (see below), or manually validate XML example files against the nmrML.xsd via Oxygens Xerces validator, ensuring syntactic validity and nmrML schema adherence.
+  * Now we run automatic validations from a Makefile (see below), or manually validate XML example files against the nmrML.xsd via Oxygens Xerces validator, ensuring syntactic validity and nmrML schema adherence.
 
 1c. For the nmrML example files:
-  * We can now check on correct usage of CV terms within the nmrML example files by triggering automatic semantic validation with the OpenMS semantic validator
+  * We now check on correct usage of CV terms within the nmrML example files by triggering automatic semantic validation with the OpenMS semantic validator
 
 **2. Automatic unit testing of nmrML files**
   * Use `make validate-all` to validate everything as contained in the Makefile, or individually for certain files by evoking the following unit tests:
@@ -32,7 +32,7 @@ Our version release process for an nmrML file and as employed under Git is as fo
    5. Semantically validate the example data files: (sem validator?)
 
 **3. Generate a browser friendly HTML documentation:**
-   * Generate HTML documentation for XSD (at http://nmrml.org/schema/v1.0.rc1/doc/) using Oxygen 
+   * Generate HTML documentation for XSD (at http://nmrml.org/schema/1.0.0/doc/) using Oxygen 
    * Generate HTML documentation for CV with Protege OWLDOc into https://github.com/nmrML/nmrML/tree/master/docs/CVDocumentation/OwlDoc 
    * Generate HTML documentation for the mapping file `make docs/mapping_and_cv.html`
 
@@ -40,15 +40,15 @@ From here on, no changes in the github nmrML master are allowed (for what locati
 
 **4. Tag a master release in Git**
 * Create a tag on the github repository master to mark the release
-* Tag release-VERSION in the github repo `git tag -a release-v1.0.RC1 -m "Creating the first official version."` (don't forget the -a here !) ... update???
+* Tag release-VERSION in the github repo `git tag -a release-1.0.0 -m "Creating the first official version."` (don't forget the -a here !) ... update???
 
 **5. Copy all files from github nmrML master to github gh-pages master**
 
-(we need a neutral uri/purl that has no version info in its path, this will be the one indexed by OLS and users using the CV, e.g. in the example xml we now refer to  `<cvList> <cv id="NMRCV" fullName="Nuclear Magnetic Resonance CV" version="1.1.0" URI="http://nmrml.org/cv/v1.1.0/nmrCV.owl"/>`)
+(we need a neutral uri/purl that has no version info in its path, this will be the one indexed by OLS and users using the CV, e.g. in the example xml we now refer to  `<cvList> <cv id="NMRCV" fullName="Nuclear Magnetic Resonance CV" version="1.1.0" URI="http://nmrml.org/cv/1.1.0/nmrCV.owl"/>`)
 
  * Copy XSD and documentation `...???
- * Copy CV and documentation `make gh-pages-cv-install`, will apear at http://nmrml.org/cv/v1.0.rc1/doc/ 
- * Copy mapping file and documentation: `make gh-pages-mapping-install`, will appear at http://nmrml.org/cv/v1.0.rc1/doc/mapping/mapping_and_cv.html 
+ * Copy CV and documentation `make gh-pages-cv-install`, will apear at http://nmrml.org/cv/1.1.0/doc/ 
+ * Copy mapping file and documentation: `make gh-pages-mapping-install`, will appear at http://nmrml.org/cv/1.1.0/doc/mapping/mapping_and_cv.html 
  * push to github nmrML gh-pages to make it live
 
 **6. Check and update the nmrML.org website**
@@ -66,7 +66,7 @@ Now we have everything updated and published in our universe, and take care of t
 
 **10. After the release, announce it at the following channels:**
   - nmrml mailing list (Please subscribe at https://groups.google.com/forum/?hl=en#!forum/nmrml )
-      info@nmrml.org
+      info@nmrml.org (this invalid? Cant receive emails...)
 For PR and wider advertisement also consider  
 ((- metabolomics news, e.g. http://www.metabonews.ca/Feb2014/MetaboNews_Feb2014.htm#Data_Standards ))
   - ISA twitter
