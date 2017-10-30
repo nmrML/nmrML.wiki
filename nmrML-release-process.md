@@ -60,13 +60,13 @@ Now we have everything updated and published in our universe, and take care of t
 
 **8. Make DJacobs parsers and the converter aware to write the new version into the generated XMLs.**
 
+**8.5 update mapping from stable release URL to latest version URL**
+ E.g. to make OLS alware of the latest stable release we use http://nmrml.org/cv/stable/nmrCV.owl
+ This URL momentarily points to http://nmrml.org/cv/v1.1.0/nmrCV.owl and need to be updated to map to the new versions folder each time we release a new nmrCV version in the future. 
+
 **9. CV awareness within ontology libraries and lookup services**
 * Upload the new nmrCV version to the Bioportal ontology library for public access
 * OLS should draw new versions form a stable release URL periodically. OLS is needed by ISA Tool based metadata validation.
-
-**9.5 update mapping from stable release URL to latest version URL**
- E.g. to make OLS alware of the latest stable release we use http://nmrml.org/cv/stable/nmrCV.owl
- This URL momentarily points to http://nmrml.org/cv/v1.1.0/nmrCV.owl and need to be updated to map to the new versions folder each time we release a new nmrCV version in the future. 
 
 **10. After the release, announce it at the following channels:**
   - nmrml mailing list (Please subscribe at https://groups.google.com/forum/?hl=en#!forum/nmrml )
