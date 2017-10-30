@@ -4,12 +4,12 @@ As nmrML is primarily composed of the XML schema file (nmrML.xsd) and the CV fil
 
 Our version release process for an nmrML file and as employed under Git is as follows:
 
-Declare Feature Freeze:
+0. Declare Feature Freeze:
 
-1. Declare a feature freeze for the release on the mailing list (info@nmrml.org or nmrML-COSMOS-FP7 forum at https://groups.google.com/forum/?hl=en#!forum/nmrml?)
-2. Tag featurefreeze-VERSION in the github repo
+* Declare a feature freeze for the release on the mailing list (info@nmrml.org or nmrML-COSMOS-FP7 forum at https://groups.google.com/forum/?hl=en#!forum/nmrml?)
+* Tag featurefreeze-VERSION in the github repo
 
-Cleanup, Check, generate derived files and prepare release:
+1. Cleanup, Check, generate derived files and prepare release:
 
 1a. For the CV: (should we branch out here to include specifics for all files ? Or handle this generally?)
 * Move helper bins with subclasses, i.e. _obsolete & _purgatory from nmrCV into a seperate file and delete them in the nmrCV
@@ -33,7 +33,6 @@ Cleanup, Check, generate derived files and prepare release:
 
 
 3. Generate a browser friendly HTML documentation:
-
    * Generate HTML documentation for XSD (at http://nmrml.org/schema/v1.0.rc1/doc/) using Oxygen 
    * Generate HTML documentation for CV with Protege OWLDOc into https://github.com/nmrML/nmrML/tree/master/docs/CVDocumentation/OwlDoc 
    * Generate HTML documentation for the mapping file `make docs/mapping_and_cv.html`
@@ -45,28 +44,31 @@ From here on, no changes in the github nmrML master are allowed (for what locati
 * Tag release-VERSION in the github repo `git tag -a release-v1.0.RC1 -m "Creating the first official version."` (don't forget the -a here !)
 
 5. Copy all files from github nmrML master to github gh-pages master 
-(we need a uri that has no version info in its path, this will be the one indexed by OLS and users using the CV)
+(we need a neutral uri/purl that has no version info in its path, this will be the one indexed by OLS and users using the CV)
+ * Copy XSD and documentation `...???
  * Copy CV and documentation `make gh-pages-cv-install`, will apear at http://nmrml.org/cv/v1.0.rc1/doc/ 
  * Copy mapping file and documentation: `make gh-pages-mapping-install`, will appear at http://nmrml.org/cv/v1.0.rc1/doc/mapping/mapping_and_cv.html 
  * push to github nmrML gh-pages to make it live
 
-6. Check the nmrML website
-* for broken links on the website with `make gh-pages-linkcheck`
-* Manually check the website for good appearance
+6. Check and update the nmrML.org website
+*  Check broken links on the website with `make gh-pages-linkcheck` and update or remove.
 
 7. Create a tag on the github repository gh-pages branch to mark the release
 
 Now we have everything updated and published in our universe, and take care of the rest of the world:
 
-8. Upload the new nmrCV version to the Bioportal ontology library for public access, OLS draw new versions form a stable release URL periodically OLS is needed by ISA Tools
+8. CV awareness within ontology libraries and lookup services
+* Upload the new nmrCV version to the Bioportal ontology library for public access
+* OLS should draw new versions form a stable release URL periodically. OLS is needed by ISA Tool based metadata validation.
 
-
-15. After the release, announce at the following channels:
+9. After the release, announce it at the following channels:
   - nmrml mailing list (Please subscribe at https://groups.google.com/forum/?hl=en#!forum/nmrml )
-  - metabolomics news,e.g. http://www.metabonews.ca/Feb2014/MetaboNews_Feb2014.htm#Data_Standards
+      info@nmrml.org
+For PR and wider advertisement also consider  
+((- metabolomics news, e.g. http://www.metabonews.ca/Feb2014/MetaboNews_Feb2014.htm#Data_Standards ))
   - ISA twitter
   - HMDB and Drugbank news section
-  - Anouncement on biosharing website
+  - Anouncement on Fairsharing website
   - rNMR mailing list: http://lists.nmrfam.wisc.edu/mailman/listinfo/rnmr at rnmr@lists.nmrfam.wisc.edu
   - RFMF email list, France 
 
@@ -74,7 +76,7 @@ Now we have everything updated and published in our universe, and take care of t
 
 A new nmrCV.owl should be released by updating the file on the github without changing the name of the file (this would alter the propagation of the file to ontology services that rely on file stable URI). For this reason an internal version number (owl:versionInfo, with two decimals (x.y.z) should be increased:
 
-•	x should be increased when a first level term are renamed added deleted or rearranged in the structure. Such rearrangement is supposed to be rare and is very likely to have repercussion on the mapping.
+•	x should be increased when a first level term are renamed added deleted or rearranged in the structure. Such rearrangement is supposed to be rare and is very likely to have repercussion on the mapping rules used for validation.
 
 •	y should be increased when any other term except the first level one is altered.
 
