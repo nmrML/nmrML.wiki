@@ -6,8 +6,8 @@ Our version release process for an nmrML file and as employed under Git is as fo
 
 **0. Declare Feature Freeze:**
 
-* Declare a feature freeze for the release on the mailing list (info@nmrml.org or nmrML-COSMOS-FP7 forum at https://groups.google.com/forum/?hl=en#!forum/nmrml?)
-* Tag featurefreeze-VERSION in the github repo
+* Declare a feature freeze for the release on the forum nmrML-COSMOS-FP7 at https://groups.google.com/forum/?hl=en#!forum/nmrml ( info@nmrML.org didnt get through...)
+* Tag featurefreeze-VERSION in the github repo (for this release VERSION="1.1.0")
 
 **1. Cleanup, Check, generate derived files and prepare release:**
 
@@ -58,11 +58,13 @@ From here on, no changes in the github nmrML master are allowed (for what locati
 
 Now we have everything updated and published in our universe, and take care of the rest of the world:
 
-**8. CV awareness within ontology libraries and lookup services**
+**8. Make DJacobs parsers and the converter aware to write the new version into the generated XMLs.**
+
+**9. CV awareness within ontology libraries and lookup services**
 * Upload the new nmrCV version to the Bioportal ontology library for public access
 * OLS should draw new versions form a stable release URL periodically. OLS is needed by ISA Tool based metadata validation.
 
-**9. After the release, announce it at the following channels:**
+**10. After the release, announce it at the following channels:**
   - nmrml mailing list (Please subscribe at https://groups.google.com/forum/?hl=en#!forum/nmrml )
       info@nmrml.org
 For PR and wider advertisement also consider  
