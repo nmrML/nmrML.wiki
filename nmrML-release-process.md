@@ -20,7 +20,7 @@ Our version release process for an nmrML file and as employed under Git is as fo
   * Now we can run automatic validations from a Makefile (see below), or manually validate XML example files against the nmrML.xsd via Oxygens Xerces validator, ensuring syntactic validity and nmrML schema adherence.
 
 1c. For the nmrML example files:
-  * We can now check on correct usage of CV terms within the nmrML example files by triggering automatic semantic validation with the OpenMS semntoc validator
+  * We can now check on correct usage of CV terms within the nmrML example files by triggering automatic semantic validation with the OpenMS semantic validator
 
 **2. Automatic unit testing of nmrML files**
   * Use `make validate-all` to validate everything as contained in the Makefile, or individually for certain files by evoking the following unit tests:
@@ -40,11 +40,12 @@ From here on, no changes in the github nmrML master are allowed (for what locati
 
 **4. Tag a master release in Git**
 * Create a tag on the github repository master to mark the release
-* Tag release-VERSION in the github repo `git tag -a release-v1.0.RC1 -m "Creating the first official version."` (don't forget the -a here !)
+* Tag release-VERSION in the github repo `git tag -a release-v1.0.RC1 -m "Creating the first official version."` (don't forget the -a here !) ... update???
 
 **5. Copy all files from github nmrML master to github gh-pages master**
 
-(we need a neutral uri/purl that has no version info in its path, this will be the one indexed by OLS and users using the CV)
+(we need a neutral uri/purl that has no version info in its path, this will be the one indexed by OLS and users using the CV, e.g. in the example xml we now refer to  `<cvList> <cv id="NMRCV" fullName="Nuclear Magnetic Resonance CV" version="1.1.0" URI="http://nmrml.org/cv/v1.1.0/nmrCV.owl"/>`)
+
  * Copy XSD and documentation `...???
  * Copy CV and documentation `make gh-pages-cv-install`, will apear at http://nmrml.org/cv/v1.0.rc1/doc/ 
  * Copy mapping file and documentation: `make gh-pages-mapping-install`, will appear at http://nmrml.org/cv/v1.0.rc1/doc/mapping/mapping_and_cv.html 
