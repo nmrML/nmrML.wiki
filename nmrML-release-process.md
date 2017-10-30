@@ -1,15 +1,20 @@
-This describes the process of releasing a new version of nmrML.
-As nmrML is composed of the XML schema file and the CV file, the release concernes these files primarily. However we try to keep the example files as well as the specification and HTML serialisations in sync as well.
+This describes the process of releasing a new versions of files which constitute nmrML.
+As nmrML is primarily composed of the XML schema file (nmrML.xsd) and the CV file (nmrCV.owl), the release concernes these files primarily, but will also tackle versions of the validation rule files (e.g. nmr-mapping.xml
+), the example data XML files as well as the specification and eventual HTML serialisations.
 
-1. Declare a feature freeze for the release on the mailing list
+Our version release process for an nmrML file and as employed under Git is as follows:
+
+Declare Feature Freeze:
+
+1. Declare a feature freeze for the release on the mailing list (info@nmrml.org or nmrML-COSMOS-FP7 forum at https://groups.google.com/forum/?hl=en#!forum/nmrml?)
 2. Tag featurefreeze-VERSION in the github repo
 
 Cleanup, Check, generate derived files and prepare release:
 
-1. In the CV: delete classes binned under _obsolete (delete also _purgatory classes ?)
-2. Remove imported artefacts from the CV
-3. Check technical correctness of CV (The CV is validated via Protege 4.0 on correct owl syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance)
-4. To support the semantic validator we have to generate an nmrCV.obo by manually saving nmrCV.owl in obo format via P4.0 save_as option
+1. In the CV: 
+* Move helper bins with subclasses, i.e. _obsolete & _purgatory from nmrCV into a seperate file and delete them in the nmrCV
+* Check technical correctness of CV (The CV is validated via Protege 4.0 on correct owl syntax and by the OntoCheck plugin for metadata completeness and label-nonredundance)
+* To support the semantic validator we generate an nmrCV.obo automatically by a script that runs daily
 
 Now we can run the automatic validations from the Makefile (see below), or manually 
 validate XML example files against the nmrML.xsd via Oxygens Xerces validator, ensuring syntactic and also (limited) semantic compliance and nmrML schema adherence.
