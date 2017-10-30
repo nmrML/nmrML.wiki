@@ -43,6 +43,7 @@ From here on, no changes in the github nmrML master are allowed (for what locati
 * Tag release-VERSION in the github repo `git tag -a release-v1.0.RC1 -m "Creating the first official version."` (don't forget the -a here !)
 
 **5. Copy all files from github nmrML master to github gh-pages master **
+
 (we need a neutral uri/purl that has no version info in its path, this will be the one indexed by OLS and users using the CV)
  * Copy XSD and documentation `...???
  * Copy CV and documentation `make gh-pages-cv-install`, will apear at http://nmrml.org/cv/v1.0.rc1/doc/ 
